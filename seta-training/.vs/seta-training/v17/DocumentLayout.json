@@ -1,12 +1,190 @@
 {
   "Version": 1,
   "WorkspaceRootPath": "C:\\Users\\dungha\\Documents\\C#\\microservices\\seta-training-microservices\\seta-training\\",
-  "Documents": [],
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{34147C06-1959-4455-AD16-5A9C5AB5FD8E}|AssetService\\AssetService.csproj|c:\\users\\dungha\\documents\\c#\\microservices\\seta-training-microservices\\seta-training\\assetservice\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{34147C06-1959-4455-AD16-5A9C5AB5FD8E}|AssetService\\AssetService.csproj|solutionrelative:assetservice\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34147C06-1959-4455-AD16-5A9C5AB5FD8E}|AssetService\\AssetService.csproj|c:\\users\\dungha\\documents\\c#\\microservices\\seta-training-microservices\\seta-training\\assetservice\\services\\sharingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{34147C06-1959-4455-AD16-5A9C5AB5FD8E}|AssetService\\AssetService.csproj|solutionrelative:assetservice\\services\\sharingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34147C06-1959-4455-AD16-5A9C5AB5FD8E}|AssetService\\AssetService.csproj|c:\\users\\dungha\\documents\\c#\\microservices\\seta-training-microservices\\seta-training\\assetservice\\services\\noteservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{34147C06-1959-4455-AD16-5A9C5AB5FD8E}|AssetService\\AssetService.csproj|solutionrelative:assetservice\\services\\noteservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34147C06-1959-4455-AD16-5A9C5AB5FD8E}|AssetService\\AssetService.csproj|c:\\users\\dungha\\documents\\c#\\microservices\\seta-training-microservices\\seta-training\\assetservice\\services\\folderservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{34147C06-1959-4455-AD16-5A9C5AB5FD8E}|AssetService\\AssetService.csproj|solutionrelative:assetservice\\services\\folderservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34147C06-1959-4455-AD16-5A9C5AB5FD8E}|AssetService\\AssetService.csproj|c:\\users\\dungha\\documents\\c#\\microservices\\seta-training-microservices\\seta-training\\assetservice\\data\\isharingrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{34147C06-1959-4455-AD16-5A9C5AB5FD8E}|AssetService\\AssetService.csproj|solutionrelative:assetservice\\data\\isharingrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34147C06-1959-4455-AD16-5A9C5AB5FD8E}|AssetService\\AssetService.csproj|c:\\users\\dungha\\documents\\c#\\microservices\\seta-training-microservices\\seta-training\\assetservice\\data\\notesrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{34147C06-1959-4455-AD16-5A9C5AB5FD8E}|AssetService\\AssetService.csproj|solutionrelative:assetservice\\data\\notesrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34147C06-1959-4455-AD16-5A9C5AB5FD8E}|AssetService\\AssetService.csproj|c:\\users\\dungha\\documents\\c#\\microservices\\seta-training-microservices\\seta-training\\assetservice\\data\\inotesreposotory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{34147C06-1959-4455-AD16-5A9C5AB5FD8E}|AssetService\\AssetService.csproj|solutionrelative:assetservice\\data\\inotesreposotory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34147C06-1959-4455-AD16-5A9C5AB5FD8E}|AssetService\\AssetService.csproj|c:\\users\\dungha\\documents\\c#\\microservices\\seta-training-microservices\\seta-training\\assetservice\\data\\foldersrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{34147C06-1959-4455-AD16-5A9C5AB5FD8E}|AssetService\\AssetService.csproj|solutionrelative:assetservice\\data\\foldersrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34147C06-1959-4455-AD16-5A9C5AB5FD8E}|AssetService\\AssetService.csproj|c:\\users\\dungha\\documents\\c#\\microservices\\seta-training-microservices\\seta-training\\assetservice\\data\\ifoldersrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{34147C06-1959-4455-AD16-5A9C5AB5FD8E}|AssetService\\AssetService.csproj|solutionrelative:assetservice\\data\\ifoldersrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34147C06-1959-4455-AD16-5A9C5AB5FD8E}|AssetService\\AssetService.csproj|c:\\users\\dungha\\documents\\c#\\microservices\\seta-training-microservices\\seta-training\\assetservice\\data\\assetdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{34147C06-1959-4455-AD16-5A9C5AB5FD8E}|AssetService\\AssetService.csproj|solutionrelative:assetservice\\data\\assetdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
   "DocumentGroupContainers": [
     {
       "Orientation": 0,
       "VerticalTabListWidth": 256,
-      "DocumentGroups": []
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 8,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "SharingService.cs",
+              "DocumentMoniker": "C:\\Users\\dungha\\Documents\\C#\\microservices\\seta-training-microservices\\seta-training\\AssetService\\Services\\SharingService.cs",
+              "RelativeDocumentMoniker": "AssetService\\Services\\SharingService.cs",
+              "ToolTip": "C:\\Users\\dungha\\Documents\\C#\\microservices\\seta-training-microservices\\seta-training\\AssetService\\Services\\SharingService.cs",
+              "RelativeToolTip": "AssetService\\Services\\SharingService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvwAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-10T00:18:16.778Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "NoteService.cs",
+              "DocumentMoniker": "C:\\Users\\dungha\\Documents\\C#\\microservices\\seta-training-microservices\\seta-training\\AssetService\\Services\\NoteService.cs",
+              "RelativeDocumentMoniker": "AssetService\\Services\\NoteService.cs",
+              "ToolTip": "C:\\Users\\dungha\\Documents\\C#\\microservices\\seta-training-microservices\\seta-training\\AssetService\\Services\\NoteService.cs",
+              "RelativeToolTip": "AssetService\\Services\\NoteService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvwAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-10T00:18:07.021Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "FolderService.cs",
+              "DocumentMoniker": "C:\\Users\\dungha\\Documents\\C#\\microservices\\seta-training-microservices\\seta-training\\AssetService\\Services\\FolderService.cs",
+              "RelativeDocumentMoniker": "AssetService\\Services\\FolderService.cs",
+              "ToolTip": "C:\\Users\\dungha\\Documents\\C#\\microservices\\seta-training-microservices\\seta-training\\AssetService\\Services\\FolderService.cs",
+              "RelativeToolTip": "AssetService\\Services\\FolderService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvwAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-10T00:17:58.032Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ISharingRepository.cs",
+              "DocumentMoniker": "C:\\Users\\dungha\\Documents\\C#\\microservices\\seta-training-microservices\\seta-training\\AssetService\\Data\\ISharingRepository.cs",
+              "RelativeDocumentMoniker": "AssetService\\Data\\ISharingRepository.cs",
+              "ToolTip": "C:\\Users\\dungha\\Documents\\C#\\microservices\\seta-training-microservices\\seta-training\\AssetService\\Data\\ISharingRepository.cs",
+              "RelativeToolTip": "AssetService\\Data\\ISharingRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvwYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-10T00:16:01.942Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "NotesRepository.cs",
+              "DocumentMoniker": "C:\\Users\\dungha\\Documents\\C#\\microservices\\seta-training-microservices\\seta-training\\AssetService\\Data\\NotesRepository.cs",
+              "RelativeDocumentMoniker": "AssetService\\Data\\NotesRepository.cs",
+              "ToolTip": "C:\\Users\\dungha\\Documents\\C#\\microservices\\seta-training-microservices\\seta-training\\AssetService\\Data\\NotesRepository.cs",
+              "RelativeToolTip": "AssetService\\Data\\NotesRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvwYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-10T00:13:05.912Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "INotesReposotory.cs",
+              "DocumentMoniker": "C:\\Users\\dungha\\Documents\\C#\\microservices\\seta-training-microservices\\seta-training\\AssetService\\Data\\INotesReposotory.cs",
+              "RelativeDocumentMoniker": "AssetService\\Data\\INotesReposotory.cs",
+              "ToolTip": "C:\\Users\\dungha\\Documents\\C#\\microservices\\seta-training-microservices\\seta-training\\AssetService\\Data\\INotesReposotory.cs",
+              "RelativeToolTip": "AssetService\\Data\\INotesReposotory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvwAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-10T00:12:46.43Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "FoldersRepository.cs",
+              "DocumentMoniker": "C:\\Users\\dungha\\Documents\\C#\\microservices\\seta-training-microservices\\seta-training\\AssetService\\Data\\FoldersRepository.cs",
+              "RelativeDocumentMoniker": "AssetService\\Data\\FoldersRepository.cs",
+              "ToolTip": "C:\\Users\\dungha\\Documents\\C#\\microservices\\seta-training-microservices\\seta-training\\AssetService\\Data\\FoldersRepository.cs",
+              "RelativeToolTip": "AssetService\\Data\\FoldersRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvwYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-10T00:12:23.557Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "IFoldersRepository.cs",
+              "DocumentMoniker": "C:\\Users\\dungha\\Documents\\C#\\microservices\\seta-training-microservices\\seta-training\\AssetService\\Data\\IFoldersRepository.cs",
+              "RelativeDocumentMoniker": "AssetService\\Data\\IFoldersRepository.cs",
+              "ToolTip": "C:\\Users\\dungha\\Documents\\C#\\microservices\\seta-training-microservices\\seta-training\\AssetService\\Data\\IFoldersRepository.cs",
+              "RelativeToolTip": "AssetService\\Data\\IFoldersRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvwAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-10T00:12:10.107Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\dungha\\Documents\\C#\\microservices\\seta-training-microservices\\seta-training\\AssetService\\Program.cs",
+              "RelativeDocumentMoniker": "AssetService\\Program.cs",
+              "ToolTip": "C:\\Users\\dungha\\Documents\\C#\\microservices\\seta-training-microservices\\seta-training\\AssetService\\Program.cs",
+              "RelativeToolTip": "AssetService\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-10T00:05:01.513Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "AssetDBContext.cs",
+              "DocumentMoniker": "C:\\Users\\dungha\\Documents\\C#\\microservices\\seta-training-microservices\\seta-training\\AssetService\\Data\\AssetDBContext.cs",
+              "RelativeDocumentMoniker": "AssetService\\Data\\AssetDBContext.cs",
+              "ToolTip": "C:\\Users\\dungha\\Documents\\C#\\microservices\\seta-training-microservices\\seta-training\\AssetService\\Data\\AssetDBContext.cs",
+              "RelativeToolTip": "AssetService\\Data\\AssetDBContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvwwAAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-10T00:03:47.482Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
     }
   ]
 }
